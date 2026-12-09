@@ -12,15 +12,15 @@
 
 <br/>
 
-### 👋 Hello, World! I'm Krishna Makwana
+### 👋 Hello, World! I'm Krishna
 
-I am a passionate developer focused on building **interactive web applications**, **AI/ML models**, and **data-driven solutions**. Currently pursuing B.Tech in Computer Science (AI & ML), I love turning research concepts into deployed, production-ready applications.
+I am a passionate developer focused on building interactive web applications, AI/ML models, and data-driven solutions — specializing in Artificial Intelligence, Machine Learning, and Data Science.
 
 <p align="left">
-  <img src="https://img.shields.io/badge/🎯_Current_Focus-Generative_AI,_LLMs_%26_Deep_Learning-1E293B?style=for-the-badge&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/🚀_Building-End--to--End_AI_Web_Apps-1E293B?style=for-the-badge&logoColor=38BDF8" />
-  <a href="https://krishna-makwana-portfolio.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-Live_3D_Showcase-0EA5E9?style=for-the-badge" /></a>
-  <a href="https://www.linkedin.com/in/krishna-makwana11"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/🎯_Current_Focus:_Generative_AI,_LLMs_%26_MLOps-161B22?style=flat-square&logoColor=white" />
+  <img src="https://img.shields.io/badge/🚀_Built_10%2B_AI_Models-161B22?style=flat-square&logoColor=white" />
+  <a href="https://krishna-makwana-portfolio.vercel.app/"><img src="https://img.shields.io/badge/🌐_3D_Portfolio-161B22?style=flat-square" /></a>
+  <a href="https://www.linkedin.com/in/krishna-makwana11"><img src="https://img.shields.io/badge/💼_LinkedIn-161B22?style=flat-square" /></a>
 </p>
 
 ---
@@ -30,51 +30,143 @@ I am a passionate developer focused on building **interactive web applications**
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🤖 Machine Learning</h4>
-      <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-      <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logoColor=white" />
-      <img src="https://img.shields.io/badge/Regression_&_Classification-0F172A?style=for-the-badge" />
-      <img src="https://img.shields.io/badge/Clustering-0F172A?style=for-the-badge" />
+      <b>Machine Learning</b><br/><br/>
+      <table>
+        <tr>
+          <td align="center" width="85">
+            <img src="https://skillicons.dev/icons?i=sklearn" width="38" height="38" alt="Scikit-Learn" /><br/>
+            <sub>Scikit-Learn</sub>
+          </td>
+          <td align="center" width="85">
+            <img src="https://cdn.simpleicons.org/xgboost/189FDD" width="38" height="38" alt="XGBoost" /><br/>
+            <sub>XGBoost</sub>
+          </td>
+          <td align="center" width="85">
+            <img src="https://img.icons8.com/fluency/48/combo-chart.png" width="38" height="38" alt="Regression" /><br/>
+            <sub>Regression</sub>
+          </td>
+          <td align="center" width="85">
+            <img src="https://img.icons8.com/fluency/48/mind-map.png" width="38" height="38" alt="Clustering" /><br/>
+            <sub>Clustering</sub>
+          </td>
+        </tr>
+      </table>
     </td>
     <td width="50%" valign="top">
-      <h4>🧬 Deep Learning & Neural Nets</h4>
-      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-      <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
-      <img src="https://img.shields.io/badge/CNNs_%26_LSTM-0F172A?style=for-the-badge" />
+      <b>Deep Learning & Neural Nets</b><br/><br/>
+      <table>
+        <tr>
+          <td align="center" width="85">
+            <img src="https://skillicons.dev/icons?i=pytorch" width="38" height="38" alt="PyTorch" /><br/>
+            <sub>PyTorch</sub>
+          </td>
+          <td align="center" width="85">
+            <img src="https://skillicons.dev/icons?i=tensorflow" width="38" height="38" alt="TensorFlow" /><br/>
+            <sub>TensorFlow</sub>
+          </td>
+          <td align="center" width="85">
+            <img src="https://cdn.simpleicons.org/keras/D00000" width="38" height="38" alt="Keras" /><br/>
+            <sub>Keras</sub>
+          </td>
+          <td align="center" width="85">
+            <img src="https://img.icons8.com/fluency/48/artificial-intelligence.png" width="38" height="38" alt="CNNs & LSTM" /><br/>
+            <sub>CNNs / LSTM</sub>
+          </td>
+        </tr>
+      </table>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>💬 Natural Language Processing & GenAI</h4>
-      <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-      <img src="https://img.shields.io/badge/Transformers-38BDF8?style=for-the-badge&logoColor=black" />
-      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-      <img src="https://img.shields.io/badge/LLMs_%26_RAG-0F172A?style=for-the-badge" />
+      <b>Natural Language Processing</b><br/><br/>
+      <table>
+        <tr>
+          <td align="center" width="85">
+            <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="38" height="38" alt="Hugging Face" /><br/>
+            <sub>Hugging Face</sub>
+          </td>
+          <td align="center" width="85">
+            <img src="https://img.icons8.com/fluency/48/bot.png" width="38" height="38" alt="Transformers" /><br/>
+            <sub>Transformers</sub>
+          </td>
+          <td align="center" width="85">
+            <img src="https://cdn.simpleicons.org/langchain/1C3C3C" width="38" height="38" alt="LangChain" /><br/>
+            <sub>LangChain</sub>
+          </td>
+          <td align="center" width="85">
+            <img src="https://img.icons8.com/fluency/48/chatgpt.png" width="38" height="38" alt="LLMs & RAG" /><br/>
+            <sub>LLMs & RAG</sub>
+          </td>
+        </tr>
+      </table>
     </td>
     <td width="50%" valign="top">
-      <h4>👁️ Computer Vision</h4>
-      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-      <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white" />
-      <img src="https://img.shields.io/badge/YOLO-00FFFF?style=for-the-badge&logo=yolo&logoColor=black" />
-      <img src="https://img.shields.io/badge/Image_Classification-0F172A?style=for-the-badge" />
+      <b>Computer Vision</b><br/><br/>
+      <table>
+        <tr>
+          <td align="center" width="85">
+            <img src="https://skillicons.dev/icons?i=opencv" width="38" height="38" alt="OpenCV" /><br/>
+            <sub>OpenCV</sub>
+          </td>
+          <td align="center" width="85">
+            <img src="https://cdn.simpleicons.org/yolo/00FFFF" width="38" height="38" alt="YOLO" /><br/>
+            <sub>YOLO</sub>
+          </td>
+          <td align="center" width="85">
+            <img src="https://img.icons8.com/fluency/48/camera-identification.png" width="38" height="38" alt="MediaPipe" /><br/>
+            <sub>MediaPipe</sub>
+          </td>
+          <td align="center" width="85">
+            <img src="https://img.icons8.com/fluency/48/visible.png" width="38" height="38" alt="Segmentation" /><br/>
+            <sub>Image Seg.</sub>
+          </td>
+        </tr>
+      </table>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4>📊 Data Science, Analytics & Full-Stack Deployment</h4>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-      <img src="https://img.shields.io/badge/Matplotlib_%26_Seaborn-11557C?style=for-the-badge" />
-      <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+      <b>Data Science, Analytics & Full-Stack</b><br/><br/>
+      <table>
+        <tr>
+          <td align="center" width="80">
+            <img src="https://skillicons.dev/icons?i=py" width="38" height="38" alt="Python" /><br/>
+            <sub>Python</sub>
+          </td>
+          <td align="center" width="80">
+            <img src="https://cdn.simpleicons.org/pandas/150458" width="38" height="38" alt="Pandas" /><br/>
+            <sub>Pandas</sub>
+          </td>
+          <td align="center" width="80">
+            <img src="https://cdn.simpleicons.org/numpy/4DABCF" width="38" height="38" alt="NumPy" /><br/>
+            <sub>NumPy</sub>
+          </td>
+          <td align="center" width="80">
+            <img src="https://img.icons8.com/color/48/power-bi.png" width="38" height="38" alt="Power BI" /><br/>
+            <sub>Power BI</sub>
+          </td>
+          <td align="center" width="80">
+            <img src="https://skillicons.dev/icons?i=postgres" width="38" height="38" alt="SQL" /><br/>
+            <sub>SQL</sub>
+          </td>
+          <td align="center" width="80">
+            <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="38" height="38" alt="Streamlit" /><br/>
+            <sub>Streamlit</sub>
+          </td>
+          <td align="center" width="80">
+            <img src="https://skillicons.dev/icons?i=react" width="38" height="38" alt="React" /><br/>
+            <sub>React</sub>
+          </td>
+          <td align="center" width="80">
+            <img src="https://skillicons.dev/icons?i=threejs" width="38" height="38" alt="Three.js" /><br/>
+            <sub>Three.js</sub>
+          </td>
+          <td align="center" width="80">
+            <img src="https://skillicons.dev/icons?i=supabase" width="38" height="38" alt="Supabase" /><br/>
+            <sub>Supabase</sub>
+          </td>
+        </tr>
+      </table>
     </td>
   </tr>
 </table>
@@ -84,12 +176,12 @@ I am a passionate developer focused on building **interactive web applications**
 ### 📊 GitHub Insights & Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Krishna-Makwana11&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9" />
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Krishna-Makwana11&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Krishna-Makwana11&theme=github_dark" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Krishna-Makwana11&theme=github_dark" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Krishna-Makwana11&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
+  <img src="https://streak-stats.demolab.com?user=Krishna-Makwana11&theme=github-dark-blue&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
 </div>
 
 ---
@@ -100,25 +192,25 @@ I am a passionate developer focused on building **interactive web applications**
   <tr>
     <td width="50%">
       <a href="https://github.com/Krishna-Makwana11/VedaCure"><b>🌿 VedaCure</b></a><br/>
-      AI-powered Ayurvedic & medicinal plant leaf identification platform using PyTorch, Computer Vision & interactive 3D UI.<br/>
-      <sub><code>Python</code> • <code>PyTorch</code> • <code>Computer Vision</code> • <code>Three.js</code></sub>
+      Healthcare & Ayurvedic medicinal plant leaf identification platform using PyTorch, Computer Vision & 3D UI.<br/>
+      <sub><code>Python</code> • <code>PyTorch</code> • <code>CNN</code> • <code>Three.js</code></sub>
     </td>
     <td width="50%">
       <a href="https://github.com/Krishna-Makwana11/SummarizeAI"><b>📝 SummarizeAI</b></a><br/>
-      NLP-based text summarization application powered by TF-IDF and a custom Transformer model trained from scratch.<br/>
+      NLP-based text summarization application using TF-IDF and a custom Transformer trained from scratch.<br/>
       <sub><code>Python</code> • <code>NLP</code> • <code>Transformers</code> • <code>TypeScript</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%">
       <a href="https://github.com/Krishna-Makwana11/AeroPulse-AI"><b>✈️ AeroPulse-AI</b></a><br/>
-      Machine Learning predictive analytics & real-time atmospheric / AQI monitoring dashboard.<br/>
-      <sub><code>Python</code> • <code>Scikit-Learn</code> • <code>JavaScript</code> • <code>ML</code></sub>
+      Machine Learning predictive analytics & real-time atmospheric AQI monitoring dashboard.<br/>
+      <sub><code>Python</code> • <code>Scikit-Learn</code> • <code>JavaScript</code></sub>
     </td>
     <td width="50%">
       <a href="https://github.com/Krishna-Makwana11/BugSense-AI"><b>🐞 BugSense-AI</b></a><br/>
-      LLM & NLP-powered automated code debugger and repository analyzer.<br/>
-      <sub><code>JavaScript</code> • <code>LLM</code> • <code>NLP</code> • <code>AI Agent</code></sub>
+      LLM & NLP-powered automated code debugging and repository analyzer assistant.<br/>
+      <sub><code>JavaScript</code> • <code>LLM</code> • <code>NLP</code></sub>
     </td>
   </tr>
 </table>
