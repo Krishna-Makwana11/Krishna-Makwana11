@@ -17,10 +17,10 @@
 I am a passionate developer focused on building interactive web applications, AI/ML models, and data-driven solutions — specializing in Artificial Intelligence, Machine Learning, and Data Science.
 
 <p align="left">
-  <img src="https://img.shields.io/badge/🎯_Current_Focus:_Generative_AI,_LLMs_%26_MLOps-161B22?style=flat-square&logoColor=white" />
-  <img src="https://img.shields.io/badge/🚀_Built_10%2B_AI_Models-161B22?style=flat-square&logoColor=white" />
-  <a href="https://krishna-makwana-portfolio.vercel.app/"><img src="https://img.shields.io/badge/🌐_3D_Portfolio-161B22?style=flat-square" /></a>
-  <a href="https://www.linkedin.com/in/krishna-makwana11"><img src="https://img.shields.io/badge/💼_LinkedIn-161B22?style=flat-square" /></a>
+  <img src="./badges/focus.svg" height="46" alt="Current Focus: Generative AI, LLMs & MLOps" />
+  <img src="./badges/models.svg" height="46" alt="Built 10+ AI Models" />
+  <a href="https://krishna-makwana-portfolio.vercel.app/"><img src="./badges/portfolio.svg" height="46" alt="3D Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/krishna-makwana11"><img src="./badges/linkedin.svg" height="46" alt="LinkedIn" /></a>
 </p>
 
 ---
